@@ -1,3 +1,3 @@
 @echo off
 cd /d "%~dp0"
-npx @modelcontextprotocol/inspector .venv\Scripts\python -m pr_review.server
+npx @modelcontextprotocol/inspector --config inspector.config.json --server pr-review

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pr-review": {
+      "command": "C:\\Personall_projects\\MCP project\\pr-review-assistant\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "pr_review.server"],
+      "env": {}
+    }
+  }
+}
