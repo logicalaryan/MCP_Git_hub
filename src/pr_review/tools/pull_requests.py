@@ -10,7 +10,7 @@ async def list_open_pull_requests(owner: str, repo: str) -> list[dict]:
         {
             "number": p["number"],
             "title": p["title"],
-            "author": p["user"]["login"],
+            "author": (p.get("user") or {}).get("login", "unknown"),
             "url": p["html_url"],
         }
         for p in prs
